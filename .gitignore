@@ -1,0 +1,16 @@
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/artifacts/
+**/cache/
+**/deployments/
+**/.next/
+**/out/
+**/.turbo/
+**/.vercel/
+
+# Env and OS
+.env
+.env.*
+.DS_Store
